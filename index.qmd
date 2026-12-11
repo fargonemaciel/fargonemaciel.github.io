@@ -1,0 +1,10 @@
+---
+title: "Blog de fargonemaciel"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+Bem-vindo ao meu blog! Aqui vou compartilhar ideias, projetos e aprendizados.

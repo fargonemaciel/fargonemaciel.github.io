@@ -1,0 +1,20 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - posts/**/*.qmd
+
+website:
+  title: "Blog de fargonemaciel"
+  description: "Ideias, projetos e aprendizados."
+  navbar:
+    left:
+      - text: Início
+        href: index.qmd
+  page-footer:
+    center: "Blog de fargonemaciel"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
