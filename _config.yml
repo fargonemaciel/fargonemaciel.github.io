@@ -1,6 +1,0 @@
-title: Blog de fargonemaciel
-description: Ideias, projetos e aprendizados.
-theme: minima
-plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
